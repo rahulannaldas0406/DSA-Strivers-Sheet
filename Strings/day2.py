@@ -33,7 +33,7 @@ print(Better_code(a,k))'''
 
 
 
-pairs=[[0, 3], [1, 2], [0, 2]]
+'''pairs=[[0, 3], [1, 2], [0, 2]]
 s="dcab"
 arr=[]
 for i in s:
@@ -41,5 +41,5 @@ for i in s:
 
 for a,b in pairs:
     arr[a],arr[b]=arr[b],arr[a]
-print(''.join(arr))
+print(''.join(arr))'''
     
